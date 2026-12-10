@@ -1,0 +1,10 @@
+.git
+.vscode
+.env
+data/raw/
+data/processed/merged_dataset.csv
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+**/*.py[cod]
+**/*.log

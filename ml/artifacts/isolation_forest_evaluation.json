@@ -1,0 +1,222 @@
+{
+  "method": "Isolation Forest",
+  "score_definition": "Anomaly score is negative sklearn score_samples; higher values indicate more isolated patterns. It is not a probability.",
+  "threshold": 0.6338672083524233,
+  "contamination": 0.01,
+  "threshold_selection": "The detector's contamination parameter sets the decision cutoff from training-period scores only. It is a review-rate choice, not a validated thermal safety or failure threshold.",
+  "random_state": 42,
+  "n_estimators": 200,
+  "training_observations": 35385,
+  "features": [
+    "inlet_mean",
+    "inlet_std",
+    "inlet_min",
+    "inlet_max",
+    "outlet_mean",
+    "outlet_std",
+    "power_mean",
+    "power_std",
+    "power_min",
+    "power_max"
+  ],
+  "preprocessing": "Existing StandardScaler fitted on training data only; no scaler was refitted for anomaly detection.",
+  "splits": {
+    "train": {
+      "samples": 35385,
+      "unusual_count": 354,
+      "unusual_percentage": 1.000423908435778,
+      "score_min": 0.3736844155220469,
+      "score_mean": 0.4442560542253923,
+      "score_median": 0.42952520693237284,
+      "score_p95": 0.5479786948857756,
+      "score_max": 0.704437895866435
+    },
+    "validation": {
+      "samples": 7574,
+      "unusual_count": 27,
+      "unusual_percentage": 0.35648270398732507,
+      "score_min": 0.3929591476948298,
+      "score_mean": 0.46805913707523905,
+      "score_median": 0.4603205045456842,
+      "score_p95": 0.5416350174346837,
+      "score_max": 0.6858443208791158
+    },
+    "test": {
+      "samples": 7575,
+      "unusual_count": 99,
+      "unusual_percentage": 1.306930693069307,
+      "score_min": 0.3843946774323119,
+      "score_mean": 0.5209640925187426,
+      "score_median": 0.5143238051463888,
+      "score_p95": 0.6157991546298816,
+      "score_max": 0.6544068813822539
+    }
+  },
+  "most_unusual_test_observations": [
+    {
+      "timestamp": "2019-12-02 13:40:00",
+      "anomaly_score": 0.6544068813822539,
+      "feature_values": {
+        "inlet_mean": 36.601409912109375,
+        "inlet_std": 3.8044357299804688,
+        "inlet_min": 24.933332443237305,
+        "inlet_max": 47.96666717529297,
+        "outlet_mean": 46.81590270996094,
+        "outlet_std": 4.330737590789795,
+        "power_mean": 312.29498291015625,
+        "power_std": 31.307403564453125,
+        "power_min": 124.66667175292969,
+        "power_max": 353.8333435058594
+      }
+    },
+    {
+      "timestamp": "2019-12-02 12:50:00",
+      "anomaly_score": 0.6537430741707378,
+      "feature_values": {
+        "inlet_mean": 36.70323944091797,
+        "inlet_std": 3.7877814769744873,
+        "inlet_min": 25.0,
+        "inlet_max": 48.0,
+        "outlet_mean": 47.133460998535156,
+        "outlet_std": 4.3763957023620605,
+        "power_mean": 314.4563293457031,
+        "power_std": 32.242103576660156,
+        "power_min": 124.75833129882812,
+        "power_max": 364.1916809082031
+      }
+    },
+    {
+      "timestamp": "2019-12-02 13:30:00",
+      "anomaly_score": 0.6529958701229693,
+      "feature_values": {
+        "inlet_mean": 36.670040130615234,
+        "inlet_std": 3.795788288116455,
+        "inlet_min": 25.0,
+        "inlet_max": 48.0,
+        "outlet_mean": 47.14822769165039,
+        "outlet_std": 4.441157817840576,
+        "power_mean": 314.6167907714844,
+        "power_std": 32.64994812011719,
+        "power_min": 125.21666717529297,
+        "power_max": 362.6333312988281
+      }
+    },
+    {
+      "timestamp": "2019-12-02 13:20:00",
+      "anomaly_score": 0.6529958701229693,
+      "feature_values": {
+        "inlet_mean": 36.67049026489258,
+        "inlet_std": 3.7979910373687744,
+        "inlet_min": 25.0,
+        "inlet_max": 48.0,
+        "outlet_mean": 47.08407974243164,
+        "outlet_std": 4.426085472106934,
+        "power_mean": 311.0544128417969,
+        "power_std": 30.891380310058594,
+        "power_min": 123.65834045410156,
+        "power_max": 366.57501220703125
+      }
+    },
+    {
+      "timestamp": "2019-12-02 14:00:00",
+      "anomaly_score": 0.6528073330331212,
+      "feature_values": {
+        "inlet_mean": 36.36664581298828,
+        "inlet_std": 3.993044853210449,
+        "inlet_min": 24.866666793823242,
+        "inlet_max": 48.0,
+        "outlet_mean": 46.50419235229492,
+        "outlet_std": 4.750792026519775,
+        "power_mean": 305.10870361328125,
+        "power_std": 35.71630859375,
+        "power_min": 125.21666717529297,
+        "power_max": 365.8416748046875
+      }
+    },
+    {
+      "timestamp": "2019-12-31 02:50:00",
+      "anomaly_score": 0.6527371061809697,
+      "feature_values": {
+        "inlet_mean": 37.066280364990234,
+        "inlet_std": 3.387002468109131,
+        "inlet_min": 27.0,
+        "inlet_max": 49.70000076293945,
+        "outlet_mean": 47.67023849487305,
+        "outlet_std": 4.158909320831299,
+        "power_mean": 300.15313720703125,
+        "power_std": 36.80602264404297,
+        "power_min": 121.82499694824219,
+        "power_max": 558.1583251953125
+      }
+    },
+    {
+      "timestamp": "2019-12-02 14:40:00",
+      "anomaly_score": 0.6525542114803906,
+      "feature_values": {
+        "inlet_mean": 36.481651306152344,
+        "inlet_std": 3.9382479190826416,
+        "inlet_min": 24.700000762939453,
+        "inlet_max": 48.0,
+        "outlet_mean": 46.72798538208008,
+        "outlet_std": 4.461649417877197,
+        "power_mean": 309.8265075683594,
+        "power_std": 29.335201263427734,
+        "power_min": 124.39167022705078,
+        "power_max": 370.42498779296875
+      }
+    },
+    {
+      "timestamp": "2019-12-02 13:50:00",
+      "anomaly_score": 0.6523334941914047,
+      "feature_values": {
+        "inlet_mean": 36.52016830444336,
+        "inlet_std": 3.925287961959839,
+        "inlet_min": 24.700000762939453,
+        "inlet_max": 48.0,
+        "outlet_mean": 46.87507629394531,
+        "outlet_std": 4.479348182678223,
+        "power_mean": 312.88092041015625,
+        "power_std": 32.306270599365234,
+        "power_min": 123.65834045410156,
+        "power_max": 366.6666564941406
+      }
+    },
+    {
+      "timestamp": "2019-12-31 03:50:00",
+      "anomaly_score": 0.6514401609894133,
+      "feature_values": {
+        "inlet_mean": 37.03355026245117,
+        "inlet_std": 3.392333984375,
+        "inlet_min": 27.0,
+        "inlet_max": 50.0,
+        "outlet_mean": 47.62971496582031,
+        "outlet_std": 4.191699504852295,
+        "power_mean": 300.80584716796875,
+        "power_std": 38.37398147583008,
+        "power_min": 124.29999542236328,
+        "power_max": 556.5999755859375
+      }
+    },
+    {
+      "timestamp": "2019-12-31 08:00:00",
+      "anomaly_score": 0.6511788767118486,
+      "feature_values": {
+        "inlet_mean": 36.532405853271484,
+        "inlet_std": 3.8517167568206787,
+        "inlet_min": 26.16666603088379,
+        "inlet_max": 50.0,
+        "outlet_mean": 47.050662994384766,
+        "outlet_std": 4.708840370178223,
+        "power_mean": 297.9546203613281,
+        "power_std": 40.48762130737305,
+        "power_min": 125.21666717529297,
+        "power_max": 556.5083618164062
+      }
+    }
+  ],
+  "limitations": [
+    "No labeled cooling-failure or validated anomaly labels are available.",
+    "Unusual observations are statistical patterns, not confirmed failures.",
+    "The contamination choice is not calibrated to operator capacity or safety."
+  ]
+}

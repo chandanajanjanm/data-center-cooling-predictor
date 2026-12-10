@@ -1,0 +1,7 @@
+fastapi
+pydantic>=2.7,<3
+uvicorn[standard]
+numpy
+joblib
+scikit-learn
+tensorflow==2.22.0
